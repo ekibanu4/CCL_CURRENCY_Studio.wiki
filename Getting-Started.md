@@ -27,6 +27,11 @@ ZIPs without installing the mod into a game.
 The editor does not require a separate Python installation. Settings, temporary
 files and backups stay under CashStudioData beside the EXE.
 
+<!-- screenshot:studio-settings.jpg -->
+[![Settings: select the inner game folder containing Binaries and Content.](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-settings.jpg)](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-settings.jpg)
+
+*Settings: select the inner game folder containing Binaries and Content. Click the image for full size.*
+
 ## Folder names: the important distinction
 
 ```text

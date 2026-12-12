@@ -24,6 +24,11 @@ already present in saves. Renaming an identity does not migrate saved money.
 Set the conversion rate deliberately. Our example NOK project uses **1:1**. The
 editor lets authors choose the rate appropriate for their gameplay setup.
 
+<!-- screenshot:studio-currency-settings.jpg -->
+[![Currency identity, name, symbol, conversion rate and optional counter icon.](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-currency-settings.jpg)](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-currency-settings.jpg)
+
+*Currency identity, name, symbol, conversion rate and optional counter icon. Click the image for full size.*
+
 ## Edit a standard currency
 
 Use **Edit game currency...** for **USD, EUR, GBP or JPY**. Replace artwork on an
@@ -38,6 +43,11 @@ Regular and collectible versions can have different artwork.
 **Package contents** lists currencies, notes and coins with inclusion checkboxes.
 Exclude anything you do not want to distribute. Select an item to inspect its
 artwork, including UV sides when supplied.
+
+<!-- screenshot:studio-package-contents.jpg -->
+[![Use the inclusion checkboxes, then select a denomination to preview its pictures.](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-package-contents.jpg)](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-package-contents.jpg)
+
+*Use the inclusion checkboxes, then select a denomination to preview its pictures. Click the image for full size.*
 
 ## Save an editable project
 

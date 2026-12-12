@@ -1,5 +1,10 @@
 # Quests and collection frames
 
+<!-- screenshot:studio-quests.jpg -->
+[![Enable a story chain and configure its generated chapters. Select a chapter to edit it.](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-quests.jpg)](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-quests.jpg)
+
+*Enable a story chain and configure its generated chapters. Select a chapter to edit it. Click the image for full size.*
+
 ## Random jobs
 
 Registered currencies and denominations can appear in the game's random money

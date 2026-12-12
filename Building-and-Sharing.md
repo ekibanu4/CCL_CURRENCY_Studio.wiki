@@ -12,6 +12,11 @@ Core is shared by all packs. A pack contains its own currencies, artwork and
 generated quest/frame resources. Folder mode keeps intermediate archives under
 BuildHistory/FolderArchives; distribute the ready package, not build history.
 
+<!-- screenshot:studio-build.jpg -->
+[![Build controls: output location, package name and ZIP / Folder / Both. This example has passed Validate data; automatic installation is off.](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-build.jpg)](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-build.jpg)
+
+*Build controls: output location, package name and ZIP / Folder / Both. This example has passed Validate data; automatic installation is off. Click the image for full size.*
+
 ## ZIP layout
 
 Studio 2.0.1 writes modular game archives with one outer directory:

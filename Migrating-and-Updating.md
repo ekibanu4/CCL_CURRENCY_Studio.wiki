@@ -16,6 +16,11 @@ For an old installation managed manually or through Studio:
 Migration preserves the currency identities; it does not automatically split the
 collection into a separate pack for each currency.
 
+<!-- screenshot:studio-installation.jpg -->
+[![The Game installation tab contains Migrate combined, Open combined and Open all packs, plus the installed inventory.](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-installation.jpg)](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-installation.jpg)
+
+*The Game installation tab contains Migrate combined, Open combined and Open all packs, plus the installed inventory. Click the image for full size.*
+
 ## Replace a migrated pack with separate packs
 
 Install **all the replacement packs you want to retain together**, and approve

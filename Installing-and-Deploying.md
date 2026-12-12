@@ -21,6 +21,11 @@ Studio 2.0.1 accepts wrapped and older flat archives. It writes to the selected 
 directory without duplicating the outer CashCleanerSimulator level. Installation
 uses backups and checks currency identity conflicts before writing.
 
+<!-- screenshot:studio-installation.jpg -->
+[![Game installation lists the shared Core and installed Project Packs. Use Install ZIPs or Install latest build to deploy your output.](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-installation.jpg)](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-installation.jpg)
+
+*Game installation lists the shared Core and installed Project Packs. Use Install ZIPs or Install latest build to deploy your output. Click the image for full size.*
+
 ## Install through Vortex
 
 Use a compatible **Cash Cleaner Simulator Vortex extension**. Add the **Core ZIP**

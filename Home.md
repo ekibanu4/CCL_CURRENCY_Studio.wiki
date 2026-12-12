@@ -4,6 +4,11 @@ Create, edit and share currency packs for **Cash Cleaner Simulator**.
 
 This guide describes **Studio 2.0.1 Beta** and **CurrencyFramework Core 0.14.0 Beta**.
 
+<!-- screenshot:studio-package-contents.jpg -->
+[![Package contents and artwork previews in Currency Studio.](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-package-contents.jpg)](https://raw.githubusercontent.com/wiki/ekibanu4/CCL_CURRENCY_Studio/images/studio-package-contents.jpg)
+
+*Package contents and artwork previews in Currency Studio. Click the image for full size.*
+
 ## Choose your starting point
 
 | I want to... | Read |
