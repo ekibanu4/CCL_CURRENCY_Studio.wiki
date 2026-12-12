@@ -1,0 +1,1 @@
+Currency Studio 2.0.1 Beta / Core 0.14.0 Beta · [Wiki home](https://github.com/ekibanu4/CCL_CURRENCY_Studio/wiki/Home) · [Releases](https://github.com/ekibanu4/CCL_CURRENCY_Studio/releases) · Crazy Metal with Codex/GPT
